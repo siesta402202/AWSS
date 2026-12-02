@@ -1,3 +1,5 @@
+<img width="1919" height="1036" alt="螢幕擷取畫面 2026-12-02 144256" src="https://github.com/user-attachments/assets/21d847f2-a5ac-4413-a2a1-fe2c8d4900a6" />
+<img width="1919" height="1078" alt="螢幕擷取畫面 2026-12-02 143715" src="https://github.com/user-attachments/assets/fc83ab29-6dc0-465d-a4f2-fc61c89c6568" />
 # AWSS
 <img width="1919" height="1071" alt="螢幕擷取畫面 2026-10-28 140337" src="https://github.com/user-attachments/assets/64f4ac3e-86a8-4851-bc94-becfb672ef3d" />
 <img width="1918" height="1017" alt="螢幕擷取畫面 2026-09-30 153447" src="https://github.com/user-attachments/assets/ca7ec842-5f23-4e73-b044-5a32226df227" />
